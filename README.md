@@ -6,6 +6,8 @@ The project owner defined requirements and provided feedback during development 
 
 ## Automated check
 
-Waiting for the first automated run. The check verifies that reviewed Thai and English text stays associated with the correct pages after merging, reordering, rotating, and extracting PDF pages.
+**PASS** — 2026-11-28 08:00 UTC
 
-The check uses synthetic files and runs against the private project. Its result shows the outcome of this test, not an independent audit or a guarantee for every PDF.
+Checks that reviewed Thai and English text stays associated with the correct PDF pages after merging, reordering, rotating, and extracting pages.
+
+This check uses synthetic files and runs against the private project. A passing result covers this test case and does not guarantee every PDF.
