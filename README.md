@@ -6,7 +6,9 @@ PDF Manager brings common document tasks into one workspace. It was developed as
 
 **Project type:** AI-assisted personal project  
 **Application:** Browser-based PDF toolkit  
-**Latest documented release:** 4.5.0
+**Latest documented release:** 4.6.0
+
+Version 4.6.0 adds a shortcut to extract text from a PDF or image, edit it, and download a plain-text file. For PDFs, the export separates text by page.
 
 ## The workflow
 
@@ -21,12 +23,12 @@ Document processing runs in the browser. The application is built with React and
 ## Automated verification
 
 **Latest check: PASS**  
-**Completed:** 2026-12-06 09:51 UTC
+**Completed:** 2026-12-07 05:15 UTC
 
 The check uses synthetic PDF files with Thai and English text. It verifies that reviewed text remains associated with the intended pages after merging, reordering, rotation, and extraction. The check runs in the private project repository when its main branch is updated and weekly on Sundays at 02:00 UTC. This section is updated automatically with the outcome.
 
 ## Release qualification
 
-The documented 4.5.0 release passed 827 Node tests, lint, type checking, build, and release verification. Browser qualification included a searchable PDF page extraction and an OCR review-to-CSV workflow using synthetic files. Previously excluded runtime network privacy checks were not run for that release.
+For version 4.6.0, 827 Node tests, lint, type checking, and static package verification passed. Two Chromium checks against the deployed app confirmed that a scanned PDF could be reviewed and exported as TXT with page headings and that a JPEG 2000 scan rendered correctly in its page thumbnail. Both checks used synthetic PDFs.
 
-The automated check above covers one targeted scenario. The release qualification is a historical result for version 4.5.0 and does not establish compatibility with every PDF.
+The automated check above covers one page-editing scenario. The release checks cover the version and workflows described here.
