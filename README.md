@@ -23,7 +23,7 @@ Document processing runs in the browser. The application is built with React and
 ## Automated verification
 
 **Latest check: PASS**  
-**Completed:** 2026-12-07 05:15 UTC
+**Completed:** 2026-12-13 15:30 UTC
 
 The check uses synthetic PDF files with Thai and English text. It verifies that reviewed text remains associated with the intended pages after merging, reordering, rotation, and extraction. The check runs in the private project repository when its main branch is updated and weekly on Sundays at 02:00 UTC. This section is updated automatically with the outcome.
 
